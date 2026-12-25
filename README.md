@@ -129,6 +129,8 @@ The cache is `data/cache/<region>/<year>/<date>.json.gz`: one compressed file a 
 6. JSON output for both stages
 7. A Labs page on greyhoundapi.com
 
+Questions go to [support](https://greyhoundapi.com/support).
+
 ## Licence
 
 MIT, see `LICENSE`. GreyhoundAPI publishes factual racing data only. Nothing in this repository is a prediction, a tip or betting advice.
