@@ -1,5 +1,6 @@
 """A small GreyhoundAPI client: X-API-Key auth, pacing from the key's own limits, honest errors."""
 
+import http.client
 import json
 import socket
 import time
@@ -147,7 +148,7 @@ class Client(object):
                     body = exc.read() or b""
                 except Exception:
                     body = b""
-            except (URLError, socket.timeout, ConnectionError, OSError) as exc:
+            except (URLError, socket.timeout, ConnectionError, OSError, http.client.HTTPException) as exc:
                 tries["network"] += 1
                 reason = getattr(exc, "reason", None) or exc
                 if tries["network"] > 3:
